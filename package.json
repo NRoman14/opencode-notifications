@@ -4,7 +4,21 @@
   "private": true,
   "type": "module",
   "description": "Avisos locales de Windows con sonido opcional para OpenCode 2.6.4.",
-  "exports": { "./tui": "./tui.ts" },
-  "scripts": { "test": "node --test test/*.test.ts" },
-  "peerDependencies": { "@opencode/plugin": "2.6.4" }
+  "exports": {
+    "./tui": "./tui.ts"
+  },
+  "scripts": {
+    "test": "node --test ./test/controller.test.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": "2.6.4"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "@types/node": "24.19.5"
+  }
 }

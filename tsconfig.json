@@ -8,7 +8,14 @@
     "moduleResolution": "Bundler",
     "target": "ES2023",
     "noEmit": true,
-    "lib": ["ES2023", "DOM"]
+    "lib": [
+      "ES2023",
+      "DOM"
+    ]
   },
-  "include": ["*.ts"]
+  "include": [
+    "*.ts",
+    "*.tsx",
+    "lib"
+  ]
 }
