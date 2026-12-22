@@ -1,0 +1,10 @@
+{
+  "name": "opencode-personal-avisos",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Avisos locales de Windows con sonido opcional para OpenCode 2.6.4.",
+  "exports": { "./tui": "./tui.ts" },
+  "scripts": { "test": "node --test test/*.test.ts" },
+  "peerDependencies": { "@opencode/plugin": "2.6.4" }
+}
